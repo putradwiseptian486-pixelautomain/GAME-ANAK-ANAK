@@ -1,0 +1,6 @@
+{
+  "name": "KOIN MEHIDUPAN",
+  "description": "Game web interaktif kasino futuristik KOIN MEHIDUPAN dengan papan 6x6 koin emas dan bom, pengali x1 hingga x5, serta sistem kredit virtual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
